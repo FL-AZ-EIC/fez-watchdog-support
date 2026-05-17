@@ -1,0 +1,313 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>FEZ Watchdog – Support und Datenschutz</title>
+  <meta name="description" content="Support- und Datenschutzinformationen zur App FEZ Watchdog.">
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #0b1020;
+      --card: #141b2d;
+      --text: #f5f7fb;
+      --muted: #b8c0d4;
+      --line: rgba(255, 255, 255, 0.12);
+      --accent: #45c7ff;
+      --ok: #40d98d;
+      --warn: #ffcc4d;
+      --alarm: #ff5c5c;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: radial-gradient(circle at top, #18233d 0, var(--bg) 48%, #070a12 100%);
+      color: var(--text);
+      line-height: 1.6;
+    }
+
+    .wrap {
+      width: min(960px, calc(100% - 32px));
+      margin: 0 auto;
+      padding: 48px 0;
+    }
+
+    header {
+      padding: 36px;
+      border: 1px solid var(--line);
+      border-radius: 24px;
+      background: rgba(20, 27, 45, 0.84);
+      box-shadow: 0 20px 60px rgba(0, 0, 0, 0.35);
+    }
+
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 6px 12px;
+      border-radius: 999px;
+      background: rgba(69, 199, 255, 0.12);
+      color: var(--accent);
+      font-size: 14px;
+      font-weight: 700;
+      letter-spacing: 0.02em;
+    }
+
+    h1 {
+      margin: 18px 0 8px;
+      font-size: clamp(34px, 6vw, 56px);
+      line-height: 1.05;
+    }
+
+    h2 {
+      margin: 0 0 12px;
+      font-size: 26px;
+      line-height: 1.2;
+    }
+
+    h3 {
+      margin: 22px 0 8px;
+      font-size: 19px;
+    }
+
+    p {
+      margin: 0 0 14px;
+      color: var(--muted);
+    }
+
+    a {
+      color: var(--accent);
+      text-decoration: none;
+      font-weight: 650;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 16px;
+      margin-top: 22px;
+    }
+
+    .tile {
+      border: 1px solid var(--line);
+      border-radius: 18px;
+      padding: 18px;
+      background: rgba(255, 255, 255, 0.045);
+    }
+
+    .tile strong {
+      display: block;
+      margin-bottom: 6px;
+      color: var(--text);
+      font-size: 16px;
+    }
+
+    main {
+      display: grid;
+      gap: 18px;
+      margin-top: 22px;
+    }
+
+    section {
+      padding: 28px;
+      border: 1px solid var(--line);
+      border-radius: 22px;
+      background: rgba(20, 27, 45, 0.78);
+    }
+
+    ul {
+      margin: 10px 0 0;
+      padding-left: 22px;
+      color: var(--muted);
+    }
+
+    li {
+      margin: 6px 0;
+    }
+
+    .status-list {
+      display: grid;
+      gap: 10px;
+      padding: 0;
+      list-style: none;
+    }
+
+    .status-list li {
+      padding: 12px 14px;
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      background: rgba(255, 255, 255, 0.04);
+    }
+
+    .status-list span {
+      font-weight: 800;
+      color: var(--text);
+    }
+
+    .ok {
+      color: var(--ok);
+    }
+
+    .warn {
+      color: var(--warn);
+    }
+
+    .alarm {
+      color: var(--alarm);
+    }
+
+    footer {
+      padding: 22px 0 0;
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    @media (max-width: 760px) {
+      .wrap {
+        width: min(100% - 24px, 960px);
+        padding: 24px 0;
+      }
+
+      header,
+      section {
+        padding: 22px;
+      }
+
+      .grid {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="badge">FEZ Watchdog</div>
+      <h1>Support und Datenschutz</h1>
+      <p>
+        FEZ Watchdog ist eine interne Monitoring-App für die Feuerwehreinsatzzentrale der VG Eich.
+        Diese Seite stellt Support-, Kontakt- und Datenschutzinformationen zur App bereit.
+      </p>
+
+      <div class="grid" aria-label="Kurzüberblick">
+        <div class="tile">
+          <strong>Monitoring</strong>
+          <p>Anzeige technischer Zustände ausgewählter FEZ-Komponenten.</p>
+        </div>
+        <div class="tile">
+          <strong>Mitteilungen</strong>
+          <p>Warnungen, Alarme und Wiederherstellungen mit Detailinformationen.</p>
+        </div>
+        <div class="tile">
+          <strong>Push</strong>
+          <p>Benachrichtigungen über Apple Push Notification service.</p>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section id="support">
+        <h2>Support</h2>
+        <p>
+          Bei Fragen, Fehlern oder Auffälligkeiten zur App FEZ Watchdog wenden Sie sich bitte an den zuständigen Administrator der App.
+        </p>
+        <p>
+          Hilfreich sind kurze Angaben zu Uhrzeit, betroffenem Bereich, angezeigtem Status und möglichst ein Screenshot.
+        </p>
+
+        <h3>Typische Rückmeldungen</h3>
+        <ul>
+          <li>falsche oder unklare Statusanzeige</li>
+          <li>fehlende oder doppelte Push-Benachrichtigung</li>
+          <li>Problem beim Quittieren einer Mitteilung</li>
+          <li>fehlende oder unvollständige Detailinformationen</li>
+          <li>allgemeiner Darstellungs- oder Bedienfehler</li>
+        </ul>
+
+        <h3>Kontakt</h3>
+        <p>
+          E-Mail: <a href="mailto:mariusdeuster@web.de">mariusdeuster@web.de</a>
+        </p>
+      </section>
+
+      <section id="privacy">
+        <h2>Datenschutz</h2>
+        <p>
+          FEZ Watchdog verarbeitet nur Daten, die für den Betrieb der App, die Zustellung von Push-Benachrichtigungen,
+          die Anzeige technischer Zustände und die Quittierung von Mitteilungen erforderlich sind.
+        </p>
+
+        <h3>Verarbeitete Daten</h3>
+        <ul>
+          <li>APNs Device Token zur Zustellung von Push-Benachrichtigungen</li>
+          <li>Installations-ID der App zur technischen Gerätezuordnung</li>
+          <li>Geräte-/App-Informationen wie App-Version, Buildnummer und Bundle-ID</li>
+          <li>Status- und Ereignisdaten der überwachten FEZ-Komponenten</li>
+          <li>Quittierungsinformationen zu Mitteilungen</li>
+        </ul>
+
+        <h3>Zwecke der Verarbeitung</h3>
+        <ul>
+          <li>Anzeige des aktuellen Systemzustands in der App</li>
+          <li>Zustellung von Warnungen, Alarmen und Wiederherstellungen per Push-Benachrichtigung</li>
+          <li>Nachvollziehbarkeit, ob relevante Mitteilungen quittiert wurden</li>
+          <li>technische Fehleranalyse und Sicherstellung der App-Funktionalität</li>
+        </ul>
+
+        <h3>Keine Verarbeitung zu Werbezwecken</h3>
+        <p>
+          Die App verwendet keine Daten für Werbung, Marketing, Tracking oder Profilbildung.
+          Es werden keine Werbe-IDs verwendet und keine Daten an Werbenetzwerke weitergegeben.
+        </p>
+
+        <h3>Nicht erfasste Daten</h3>
+        <ul>
+          <li>keine Standortdaten</li>
+          <li>keine Kontakte</li>
+          <li>keine Fotos, Videos, Kamera- oder Mikrofondaten</li>
+          <li>keine Gesundheitsdaten</li>
+          <li>keine Zahlungsdaten</li>
+        </ul>
+      </section>
+
+      <section id="security">
+        <h2>Sicherheit und Zugriff</h2>
+        <p>
+          Die App ist ausschließlich für berechtigte Nutzer im Umfeld der FEZ VG Eich vorgesehen.
+          Die Übertragung zwischen App, Backend und Apple Push Notification service erfolgt über verschlüsselte Verbindungen.
+        </p>
+
+        <ul class="status-list">
+          <li><span class="ok">OK:</span> System oder Komponente befindet sich im Normalzustand.</li>
+          <li><span class="warn">Warnung:</span> Auffälligkeit oder eingeschränkter Zustand wurde erkannt.</li>
+          <li><span class="alarm">Alarm:</span> Kritischer Zustand oder relevanter Ausfall wurde erkannt.</li>
+        </ul>
+      </section>
+
+      <section id="legal">
+        <h2>Hinweise</h2>
+        <p>
+          FEZ Watchdog ersetzt keine offiziellen Melde-, Alarmierungs- oder Einsatzführungswege.
+          Die App dient der ergänzenden technischen Überwachung und internen Information.
+        </p>
+        <p>
+          Verantwortlich für Inhalte und Betrieb der App: Marius Deuster.
+        </p>
+      </section>
+    </main>
+
+    <footer>
+      <p>Stand: Mai 2026 · FEZ Watchdog</p>
+    </footer>
+  </div>
+</body>
+</html>
